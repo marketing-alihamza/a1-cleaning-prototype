@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Walkthrough or Quote | A-1 Cleaning Service, Eureka CA</title>
+<meta name="claude:search" content="Quote request page of the A-1 Cleaning Service website redesign prototype with a business walkthrough form and home booking options. A design concept, not the live site; forms do not send.">
+<meta name="description" content="Request a commercial cleaning walkthrough or book a home cleaning with A-1 Cleaning Service in Eureka. Same-business-day reply, walkthrough within 48 hours, written scope and fixed price.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="assets/brand/logo.png">
+<style>
+.quote-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.quote-side{position:sticky;top:110px}
+.quote-side .mini{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+.quote-side .mini svg{width:22px;height:22px;color:var(--red);flex:none;margin-top:2px}
+.quote-side .mini b{display:block;color:var(--navy)}
+.quote-side .mini p{font-size:14.5px;color:var(--ink-2)}
+.tabs{display:flex;gap:6px;background:var(--paper);padding:6px;border-radius:999px;margin-bottom:26px}
+.tabs button{flex:1;min-width:0;padding:12px 10px;font-size:14.5px;border:0;border-radius:999px;background:transparent;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.25s}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:var(--shadow-sm)}
+.panel{display:none}.panel.is-active{display:block}
+.home-panel .opt{display:flex;gap:16px;align-items:center;padding:18px;border:1.5px solid var(--line-2);border-radius:14px;margin-bottom:12px;transition:.2s}
+.home-panel .opt:hover{border-color:var(--navy);background:var(--paper)}
+.home-panel .opt b{display:block;color:var(--navy)}
+.home-panel .opt small{color:var(--ink-3)}
+.home-panel .opt .btn{margin-left:auto}
+@media (max-width:900px){.quote-grid{grid-template-columns:1fr}.quote-side{position:static}}
+@media (max-width:640px){.home-panel .opt{flex-direction:column;align-items:stretch}.home-panel .opt .btn{margin-left:0}}
+</style>
+</head>
+<body data-page="quote">
+<div id="site-header"></div>
+
+<section class="section bg-paper" style="padding-top:clamp(40px,5vw,72px)">
+  <div class="container">
+    <div class="quote-grid">
+      <div class="quote-side reveal">
+        <span class="eyebrow">Get a quote</span>
+        <h1 style="font-size:clamp(38px,4.6vw,60px)">Tell us about the space.</h1>
+        <p class="lead" style="margin:18px 0 28px">A real person at our Eureka office replies the same business day. For facilities, a supervisor walks the site within 48 hours and returns a written scope with a fixed price. For homes, you can skip the form and book online with real availability.</p>
+        <div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Same business day reply</b><p>Mon–Fri 8am–5pm. Text 707-442-3229 anytime.</p></div></div>
+        <div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><div><b>Written scope, fixed price</b><p>No hidden fees and no long-term contracts.</p></div></div>
+        <div class="mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div><b>Licensed, insured, background-checked</b><p>Certificate of insurance available on request.</p></div></div>
+        <div class="mini" style="border-bottom:1px solid var(--line)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><div><b>4.8 stars · 1,213 reviews</b><p>Best of Humboldt, Best in Show 2025.</p></div></div>
+      </div>
+
+      <div class="form reveal" data-delay="1">
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="biz">For a business or facility</button>
+          <button role="tab" aria-selected="false" data-tab="home">For my home</button>
+        </div>
+
+        <div class="panel is-active" id="panel-biz">
+          <h3>Request a walkthrough</h3>
+          <p class="sub">Takes about two minutes. We will confirm a time to walk the space.</p>
+          <form data-proto novalidate>
+            <div class="frow">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Jordan Lee"></div>
+              <div class="field"><label for="org">Organization</label><input id="org" name="org" required placeholder="Company or agency"></div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="email">Email</label><input id="email" type="email" name="email" required placeholder="you@company.com"></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" required placeholder="(707) 555-0100"></div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="type">Facility type</label><select id="type" name="type" required><option value="">Select one</option><option>Office / corporate</option><option>Medical / dental / healthcare</option><option>Multi-tenant / property management</option><option>Retail / restaurant / hospitality</option><option>Industrial / manufacturing</option><option>Government / municipal / school</option><option>Other</option></select></div>
+              <div class="field"><label for="sqft">Approximate size</label><select id="sqft" name="sqft"><option value="">Select one</option><option>Under 2,500 sq ft</option><option>2,500–5,000 sq ft</option><option>5,000–15,000 sq ft</option><option>15,000–50,000 sq ft</option><option>Over 50,000 sq ft / multi-site</option></select></div>
+            </div>
+            <div class="field full" style="margin-bottom:16px"><label>How often?</label>
+              <div class="seg">
+                <input type="radio" name="freq" id="f1" value="Nightly"><label for="f1">Nightly</label>
+                <input type="radio" name="freq" id="f2" value="2-3x week" checked><label for="f2">2–3× a week</label>
+                <input type="radio" name="freq" id="f3" value="Weekly"><label for="f3">Weekly</label>
+                <input type="radio" name="freq" id="f4" value="One-time"><label for="f4">One-time project</label>
+              </div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="city">Location</label><select id="city" name="city"><option>Eureka</option><option>Arcata</option><option>McKinleyville</option><option>Fortuna</option><option>Trinidad</option><option>Ferndale</option><option>Scotia</option><option>Elsewhere in Humboldt County</option></select></div>
+              <div class="field"><label for="when">Best time to reach you</label><select id="when" name="when"><option>Morning</option><option>Afternoon</option><option>Text me anytime</option></select></div>
+            </div>
+            <div class="field full" style="margin-bottom:8px"><label for="notes">Anything we should know?</label><textarea id="notes" name="notes" placeholder="Current vendor, pain points, access hours, specialty needs such as floor care, windows or medical protocols…"></textarea></div>
+            <div class="field full" style="margin-top:16px"><button class="btn btn-primary btn-lg" type="submit">Request my walkthrough</button></div>
+            <p class="fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No obligation. We never share your details. Prefer to talk? Call or text <a href="tel:+17074423229" style="font-weight:600;color:var(--navy)">707-442-3229</a>.</p>
+          </form>
+          <div class="form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <h3>Got it. We will be in touch today.</h3>
+            <p class="muted" style="margin-top:10px">A supervisor will confirm a walkthrough time by phone or text. In the prototype, this form does not send anywhere; on the live site it will create a lead in Housecall Pro and notify the office.</p>
+          </div>
+        </div>
+
+        <div class="panel home-panel" id="panel-home">
+          <h3>Book your home cleaning</h3>
+          <p class="sub">See real availability and an upfront estimate. Takes about a minute.</p>
+          <div class="opt"><div><b>Recurring maid service</b><small>Weekly, bi-weekly or monthly</small></div><a class="btn btn-primary btn-sm" href="#" data-book>Book</a></div>
+          <div class="opt"><div><b>Deep or move-out clean</b><small>One-time, top-to-bottom</small></div><a class="btn btn-primary btn-sm" href="#" data-book>Book</a></div>
+          <div class="opt"><div><b>Carpet &amp; upholstery cleaning</b><small>Hot-water extraction</small></div><a class="btn btn-primary btn-sm" href="#" data-book>Book</a></div>
+          <div class="opt"><div><b>Windows, gutters or solar panels</b><small>Interior / exterior</small></div><a class="btn btn-primary btn-sm" href="#" data-book>Book</a></div>
+          <p class="fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Rather talk it through, or need a custom quote for a large home or estate cleanout? Call or text <a href="tel:+17074423229" style="font-weight:600;color:var(--navy)">707-442-3229</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head sec-head--center reveal"><span class="eyebrow">After you submit</span><h2>What happens next.</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>We call or text you</h3><p>Same business day, from a real person in the Eureka office, to confirm details and a walkthrough time.</p><span class="time">Within hours</span></div>
+      <div class="step reveal" data-delay="1"><h3>Supervisor walkthrough</h3><p>Thirty minutes on site. We look at every area, ask what matters most, and note access and schedule requirements.</p><span class="time">Within 48 hours</span></div>
+      <div class="step reveal" data-delay="2"><h3>Written scope and price</h3><p>A clear document showing exactly what gets done and how often, with a fixed monthly price. Start when you are ready.</p><span class="time">Within days</span></div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/main.js"></script>
+<script>
+document.querySelectorAll('.tabs [role=tab]').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected','false'));
+  t.setAttribute('aria-selected','true');
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('is-active'));
+  document.getElementById('panel-'+t.dataset.tab).classList.add('is-active');
+}));
+if(location.hash==='#home'){document.querySelector('[data-tab=home]').click();}
+</script>
+</body>
+</html>
